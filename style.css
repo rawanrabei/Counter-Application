@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  background: darkgray;
+}
+
+.app .middle {
+  border: solid rgb(94, 94, 94);
+  background: rgb(213 216 221);
+}
+
+.input .initialCountInput:focus {
+  outline: none;
+}
+
+@media screen and (min-width: 425px) and (max-width: 521px) {
+  .app .middle .input {
+    flex-direction: column;
+  }
+}
